@@ -1,32 +1,33 @@
 # Streamlit – Python Web Applications
 
-This repository is dedicated to learning and exploring **Streamlit**, a Python framework for building interactive web applications. It will cover fundamental concepts, UI components, user interactions, data visualization, and AI-powered applications.
+This repository focuses on learning and exploring **Streamlit**, a Python framework for building interactive web applications. It covers fundamental concepts, UI components, user interactions, file handling and text processing.
 
-## 🎯 Learning Objectives
+## 📂 Repository Structure
 
-- Understanding Streamlit fundamentals.
-- Building interactive web applications using Python.
-- Working with widgets, buttons, forms and user inputs.
-- Handling file uploads and document processing.
-- Creating interactive data visualizations and dashboards.
-- Integrating Machine Learning, Deep Learning and Generative AI models into web applications.
+| Sr. No. | Folder | Description |
+|:---:|---|---|
+| 01 | `01_Basics` | Streamlit fundamentals, UI components, user inputs, buttons, PDF uploads, text extraction and text chunking. |
 
-## 🛠️ Technologies
+## 🛠️ Technologies & Libraries
 
 - **Programming Language:** Python
 - **Framework:** Streamlit
-- **Tools:** VS Code, Git, GitHub
+- **Libraries:** PyPDF2
 
-## 📚 Topics Covered
+## 📦 Installation
 
-- Streamlit Basics
-- UI Components & Widgets
-- User Input & Interactions
-- File Handling
-- Data Visualization
-- Interactive Dashboards
-- Machine Learning Applications
-- Deep Learning Applications
+```bash
+pip install streamlit PyPDF2
+```
+
+## 🎯 Learning Objectives
+
+- Understanding Streamlit fundamentals and UI components.
+- Building interactive Python web applications.
+- Handling user inputs, buttons and file uploads.
+- Processing PDF documents and extracting text.
+- Implementing text chunking techniques.
+- Developing interactive applications using Python.
 
 ## 👨‍💻 Author
 
