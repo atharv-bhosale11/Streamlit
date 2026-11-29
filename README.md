@@ -23,11 +23,12 @@ pip install streamlit PyPDF2
 ## 🎯 Learning Objectives
 
 - Understanding Streamlit fundamentals and UI components.
-- Building interactive Python web applications.
+- Building interactive web applications using Python.
 - Handling user inputs, buttons and file uploads.
 - Processing PDF documents and extracting text.
 - Implementing text chunking techniques.
-- Developing interactive applications using Python.
+- Creating dynamic and interactive user interfaces.
+- Developing practical applications through hands-on Streamlit programming.
 
 ## 👨‍💻 Author
 
