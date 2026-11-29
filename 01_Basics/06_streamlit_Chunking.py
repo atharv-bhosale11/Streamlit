@@ -6,11 +6,11 @@ text = st.text_area("Enter Text")
 
 if text:
 
-    chunk_size = 80
+    chunk_size = 100
 
     chunks = []
 
-    for i in range(0, len(text), chunk_size):
+    for i in range(len(text), chunk_size):
         chunks.append(text[i:i+chunk_size])
 
     st.write("Total Chunks:", len(chunks))
