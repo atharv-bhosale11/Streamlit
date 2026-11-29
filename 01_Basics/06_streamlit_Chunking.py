@@ -16,5 +16,5 @@ if text:
     st.write("Total Chunks:", len(chunks))
 
     for index, chunk in enumerate(chunks):
-        st.write(f"Chunk {index}")
+        st.write(f"Chunk {index+1}")
         st.info(chunk)
