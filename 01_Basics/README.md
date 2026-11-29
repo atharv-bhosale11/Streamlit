@@ -45,6 +45,8 @@ streamlit run 01_streamlit_JayGanesh.py
 - Understanding Streamlit fundamentals and UI components.
 - Creating interactive web applications.
 - Handling user inputs and button events.
+- Uploading and processing PDF documents.
+- Extracting text from PDF files.
 
 ## 👨‍💻 Author
 
