@@ -1,6 +1,6 @@
 # Streamlit Basics
 
-This section introduces Streamlit fundamentals and demonstrates how to build interactive web applications using Python.
+This section covers Streamlit fundamentals and demonstrates how to build interactive web applications using Python.
 
 ## 📌 Programs
 
@@ -14,17 +14,24 @@ This section introduces Streamlit fundamentals and demonstrates how to build int
 - Implements button functionality using `st.button()` and displays a success message.
 
 **04. PDF File Upload – `04_streamlit_fileUpload.py`**
-- Allows users to upload PDF documents using `st.file_uploader()` and displays a success message after uploading.
+- Allows users to upload PDF documents using `st.file_uploader()`.
+
+**05. PDF Text Extraction – `05_streamlit_TextExtraction.py`**
+- Extracts and displays text from uploaded PDF documents using PyPDF2.
+
+**06. Text Chunking – `06_streamlit_Chunking.py`**
+- Splits user-provided text into smaller chunks and displays the total number of chunks.
 
 ## 🛠️ Technologies Used
 
 - **Language:** Python
 - **Framework:** Streamlit
+- **Library:** PyPDF2
 
 ## 📦 Installation
 
 ```bash
-pip install streamlit
+pip install streamlit PyPDF2
 ```
 
 ## ▶️ How to Run
@@ -35,11 +42,9 @@ streamlit run 01_streamlit_JayGanesh.py
 
 ## 🎯 Learning Objectives
 
-- Streamlit fundamentals and UI components.
+- Understanding Streamlit fundamentals and UI components.
 - Creating interactive web applications.
-- Handling user input and button events.
-- PDF file uploading and handling.
-- Displaying dynamic messages using Streamlit.
+- Handling user inputs and button events.
 
 ## 👨‍💻 Author
 
