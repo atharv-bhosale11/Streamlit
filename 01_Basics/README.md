@@ -46,7 +46,8 @@ streamlit run 01_streamlit_JayGanesh.py
 - Creating interactive web applications.
 - Handling user inputs and button events.
 - Uploading and processing PDF documents.
-- Extracting text from PDF files. 
+- Extracting text from PDF files.
+- Implementing basic text chunking techniques.
 
 ## 👨‍💻 Author
 
