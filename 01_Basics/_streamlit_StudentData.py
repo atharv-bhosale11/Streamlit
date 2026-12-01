@@ -11,11 +11,11 @@ with st.form("student_form"):
 
     name = st.text_input("Student Name")
 
-    math = st.number_input("Mathematics", 0, 50, 0)
+    math = st.number_input("Mathematics", 0, 100, 0)
 
-    science = st.number_input("Science", 0, 50, 0)
+    science = st.number_input("Science", 0, 100, 0)
 
-    python = st.number_input("Python", 0, 50, 0)
+    python = st.number_input("Python", 0, 100, 0)
 
     submit = st.form_submit_button("Analyze Performance")
 
@@ -70,6 +70,6 @@ if submit:
         st.bar_chart(df.set_index("Subject"))
 
         if all(mark >= 35 for mark in marks.values()):
-            st.success("Result: Pass")
+            st.success("Result: PASS")
         else:
-            st.error("Result: Fail")
+            st.error("Result: FAIL")
