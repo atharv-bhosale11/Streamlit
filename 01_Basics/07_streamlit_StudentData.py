@@ -7,7 +7,7 @@ st.title("Student Performance Dashboard")
 
 st.write("Enter student details and marks to analyze performance.")
 
-with st.form("student_form"):
+with st.form("student_form"): 
 
     name = st.text_input("Student Name")
 
