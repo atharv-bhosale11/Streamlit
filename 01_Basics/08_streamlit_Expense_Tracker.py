@@ -59,7 +59,7 @@ if st.session_state.expenses:
 
     # Total Expense
 
-    total = df["Amount"]
+    total = df["Amount"].sum()
 
     st.metric("Total Expenses", f"₹{total}")
 
