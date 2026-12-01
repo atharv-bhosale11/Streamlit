@@ -5,12 +5,8 @@ st.set_page_config(page_title="Expense Tracker", page_icon="💰")
 
 st.title("Personal Expense Tracker")
 
-# Initialize Session State
-
 if "expenses" not in st.session_state:
     st.session_state.expenses = []
-
-# Expense Input
 
 st.subheader("Add New Expense")
 
@@ -45,9 +41,6 @@ with st.form("expense_form"):
 
         else:
             st.error("Please enter expense description.")
-
-
-# Display Expenses
 
 st.subheader("Expense Records")
 
