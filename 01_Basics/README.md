@@ -22,22 +22,25 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 **06. Text Chunking – `06_streamlit_Chunking.py`**
 - Splits user-provided text into smaller chunks and displays the total number of chunks.
 
+**07. Student Performance Dashboard – `07_streamlit_Student.py`**
+- Accepts student details and subject marks, calculates total and average marks, determines grades, and visualizes subject-wise performance using charts.
+
 ## 🛠️ Technologies Used
 
 - **Language:** Python
 - **Framework:** Streamlit
-- **Library:** PyPDF2
+- **Libraries:** PyPDF2, Pandas
 
 ## 📦 Installation
 
 ```bash
-pip install streamlit PyPDF2
+pip install streamlit PyPDF2 pandas
 ```
 
 ## ▶️ How to Run
 
 ```bash
-streamlit run 01_streamlit_JayGanesh.py
+python -m streamlit run 01_streamlit_JayGanesh.py
 ```
 
 ## 🎯 Learning Objectives
@@ -47,7 +50,6 @@ streamlit run 01_streamlit_JayGanesh.py
 - Handling user inputs and button events.
 - Uploading and processing PDF documents.
 - Extracting text from PDF files.
-- Implementing basic text chunking techniques.
 
 ## 👨‍💻 Author
 
