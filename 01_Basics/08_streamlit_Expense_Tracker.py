@@ -12,7 +12,7 @@ st.subheader("Add New Expense")
 
 with st.form("expense_form"):
 
-    description = st.text_input("Expense Description")
+    description = st.text_input("Expense Description") 
 
     amount = st.number_input(
         "Amount (₹)",
