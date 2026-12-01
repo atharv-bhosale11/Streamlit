@@ -37,15 +37,15 @@ if submit:
 
         average = total / len(marks)
 
-        if average > 90:
+        if average >= 90:
             grade = "A+"
-        elif average > 80:
+        elif average >= 80:
             grade = "A"
-        elif average > 70:
+        elif average >= 70:
             grade = "B"
-        elif average > 60:
+        elif average >= 60:
             grade = "C"
-        elif average > 35:
+        elif average >= 35:
             grade = "D"
         else:
             grade = "F"
@@ -69,7 +69,7 @@ if submit:
 
         st.bar_chart(df.set_index("Subject"))
 
-        if all(mark > 35 for mark in marks.values()):
+        if all(mark >= 35 for mark in marks.values()):
             st.success("Result: Pass")
         else:
             st.error("Result: Fail")
