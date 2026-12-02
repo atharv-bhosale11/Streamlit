@@ -4,7 +4,7 @@ st.set_page_config(page_title="Python Quiz", page_icon="📝")
 
 st.title("📝 Python Programming Quiz")
 
-st.write("Test your Python programming knowledge!")
+st.write("Test your Python programming knowledge!") 
 
 questions = [
     {
