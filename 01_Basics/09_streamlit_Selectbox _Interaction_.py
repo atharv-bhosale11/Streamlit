@@ -8,7 +8,7 @@ languages = {
     "Python": "Python is widely used in AI, Machine Learning and Data Science.",
     "Java": "Java is an object-oriented language used for application development.",
     "C": "C is a procedural programming language used for system programming.",
-    "C++": "C++ supports object-oriented programming and competitive programming."
+    "C++": "C++ supports object-oriented programming and competitive programming." 
 }
 
 option = st.selectbox(
@@ -18,7 +18,7 @@ option = st.selectbox(
 
 st.subheader("Selected Language")
 
-st.success("You selected: {option}")
+st.success(f"You selected: {option}")
 
 st.info(languages[option])
 
