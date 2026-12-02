@@ -1,6 +1,6 @@
 # Streamlit Basics
 
-This section covers Streamlit fundamentals and demonstrates how to build interactive web applications using Python.
+This section covers Streamlit fundamentals and demonstrates how to build interactive web applications, dashboards and user-friendly interfaces using Python.
 
 ## 📌 Programs
 
@@ -22,35 +22,46 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 **06. Text Chunking – `06_streamlit_Chunking.py`**
 - Splits user-provided text into smaller chunks and displays the total number of chunks.
 
-**07. Student Performance Dashboard – `07_streamlit_Student.py`**
-- Accepts student details and subject marks, calculates total and average marks, determines grades, and visualizes subject-wise performance using charts.
+**07. Student Performance Dashboard – `07_streamlit_StudentData.py`**
+- Implements a student performance dashboard using Streamlit forms and data handling.
+
+**08. Expense Tracker – `08_streamlit_Expense_Tracker.py`**
+- Develops an interactive expense tracker using Streamlit.
 
 ## 🛠️ Technologies Used
 
-- **Language:** Python
+- **Programming Language:** Python
 - **Framework:** Streamlit
-- **Libraries:** PyPDF2, Pandas
+- **Library:** PyPDF2
 
 ## 📦 Installation
 
 ```bash
-pip install streamlit PyPDF2 pandas
+pip install streamlit PyPDF2
 ```
 
 ## ▶️ How to Run
 
 ```bash
-python -m streamlit run 01_streamlit_JayGanesh.py
+streamlit run filename.py
 ```
 
 ## 🎯 Learning Objectives
 
 - Understanding Streamlit fundamentals and UI components.
 - Creating interactive web applications.
-- Handling user inputs and button events.
+- Handling user inputs, buttons and forms.
 - Uploading and processing PDF documents.
-- Extracting text from PDF files.
+- Extracting text and implementing text chunking.
+- Building interactive dashboards.
+- Developing student performance and expense tracking applications.
 
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
+
+GitHub: [atharv-bhosale11](https://github.com/atharv-bhosale11)
+
+---
+
+*Learning Streamlit through hands-on Python programming.*
