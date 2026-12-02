@@ -62,7 +62,3 @@ streamlit run filename.py
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
-
----
-
-*Learning Streamlit through hands-on Python programming.*
