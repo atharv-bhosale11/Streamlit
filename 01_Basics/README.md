@@ -26,7 +26,7 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 - Implements a student performance dashboard using Streamlit forms and data handling.
 
 **08. Expense Tracker – `08_streamlit_Expense_Tracker.py`**
-- Develops an interactive expense tracker using Streamlit.
+- Develops an interactive expense tracker dashboard using Streamlit.
 
 ## 🛠️ Technologies Used
 
@@ -48,13 +48,9 @@ streamlit run filename.py
 
 ## 🎯 Learning Objectives
 
-- Understanding Streamlit fundamentals and UI components.
-- Creating interactive web applications.
-- Handling user inputs, buttons and forms.
-- Uploading and processing PDF documents.
-- Extracting text and implementing text chunking.
-- Building interactive dashboards.
-- Developing student performance and expense tracking applications.
+- Developing interactive web applications using Streamlit.
+- Implementing dynamic user interfaces and interactive components.
+- Managing user inputs, forms and file uploads.
 
 ## 👨‍💻 Author
 
