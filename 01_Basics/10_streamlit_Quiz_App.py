@@ -53,4 +53,39 @@ with st.form("quiz_form"):
 
     submit = st.form_submit_button("Submit Quiz")
 
+if submit:
+
+    if None in user_answers:
+
+        st.warning("Please answer all questions.")
+
+    else:
+
+        score = 0
+
+        for index, question in enumerate(questions):
+
+            if user_answers[index] == question["answer"]:
+                score += 1
+
+        percentage = (score / len(questions)) * 100
+
+        st.divider()
+
+        st.subheader("Quiz Results")
+
+        col1, col2 = st.columns(2)
+
+        col1.metric("Total Score", f"{score}/{len(questions)}")
+
+        col2.metric("Percentage", f"{percentage:.2f}%")
+
+        if percentage >= 80:
+            st.success("Excellent Performance!")
+
+        elif percentage >= 60:
+            st.info("Good Performance!")
+
+        else:
+            st.warning("Keep Practicing!")
 
