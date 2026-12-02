@@ -51,13 +51,12 @@ streamlit run filename.py
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
 - Managing user inputs, forms and file uploads.
+- Performing PDF processing, text extraction and text chunking.
+- Building data-driven dashboards and visualization interfaces.
+- Developing practical applications for student performance analysis and expense tracking.
+- Integrating Python libraries to create functional and user-friendly applications.
 
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
 
-GitHub: [atharv-bhosale11](https://github.com/atharv-bhosale11)
-
----
-
-*Learning Streamlit through hands-on Python programming.*
