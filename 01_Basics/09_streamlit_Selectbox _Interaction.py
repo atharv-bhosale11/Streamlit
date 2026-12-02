@@ -6,8 +6,8 @@ st.write("Select your favourite programming language:")
 
 languages = {
     "Python": "Python is widely used in AI, Machine Learning and Data Science.",
-    "Java": "Java is an object-oriented language used for application development.",
     "C": "C is a procedural programming language used for system programming.",
+     "Java": "Java is an object-oriented language used for application development.",
     "C++": "C++ supports object-oriented programming and competitive programming." 
 }
 
