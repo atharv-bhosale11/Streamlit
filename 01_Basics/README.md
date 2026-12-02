@@ -30,7 +30,10 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 **09. Selectbox Interaction – `09_streamlit_Selectbox _Interaction.py`**
 - Implements an interactive dropdown menu using `st.selectbox()` with dynamic descriptions and confirmation messages.
-
+  
+**10. Python Quiz Application – `10_streamlit_Quiz_App.py`**
+- Developed an interactive Python quiz using Streamlit forms and radio buttons.
+  
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
