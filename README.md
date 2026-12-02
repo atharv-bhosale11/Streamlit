@@ -25,6 +25,8 @@ pip install streamlit PyPDF2
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
 - Managing user inputs, buttons, dropdowns and forms.
+- Performing PDF uploads, text extraction and text chunking.
+- Building interactive dashboards and practical applications.
 
 ## 👨‍💻 Author
 
