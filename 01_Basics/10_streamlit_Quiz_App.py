@@ -89,3 +89,17 @@ if submit:
         else:
             st.warning("Keep Practicing!")
 
+st.subheader("Answer Review")
+
+        for index, question in enumerate(questions):
+
+            st.write(f"**Q{index + 1}: {question['question']}**")
+
+            if user_answers[index] == question["answer"]:
+                st.success("Correct Answer")
+
+            else:
+                st.error(
+                    f"Your Answer: {user_answers[index]} | "
+                    f"Correct Answer: {question['answer']}"
+                )
