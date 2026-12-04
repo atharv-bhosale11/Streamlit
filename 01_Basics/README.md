@@ -30,10 +30,13 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 **09. Selectbox Interaction – `09_streamlit_Selectbox _Interaction.py`**
 - Implements an interactive dropdown menu using `st.selectbox()` with dynamic descriptions and confirmation messages.
-  
+
 **10. Python Quiz Application – `10_streamlit_Quiz_App.py`**
 - Developed an interactive Python quiz using Streamlit forms and radio buttons.
-  
+
+**11. Session State – `11_streamlit_Session_State.py`**
+- Implements Streamlit session state to maintain counter values across reruns with interactive increase, decrease and reset buttons.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
@@ -56,6 +59,8 @@ streamlit run filename.py
 
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
+- Performing PDF processing, text extraction and text chunking.
+- Managing application data using Streamlit Session State.
 
 ## 👨‍💻 Author
 
