@@ -56,8 +56,6 @@ streamlit run filename.py
 
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
-- Managing user inputs, forms and file uploads.
-- Performing PDF processing, text extraction and text chunking.
 
 ## 👨‍💻 Author
 
