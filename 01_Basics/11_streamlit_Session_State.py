@@ -55,6 +55,6 @@ st.divider()
 
 # Display Counter Status
 if st.session_state.count == 0:
-    st.info("Counter is currently at zero.")
+    st.info("Counter is currently at zero.") 
 else:
     st.success(f"Counter value is {st.session_state.count}.")
