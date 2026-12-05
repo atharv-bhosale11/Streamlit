@@ -37,6 +37,9 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 **11. Session State – `11_streamlit_Session_State.py`**
 - Implements Streamlit session state to maintain counter values across reruns with interactive increase, decrease and reset buttons.
 
+**12. Student Registration Form – `12_streamlit_Forms.py`**
+- Creates an interactive student registration form using `st.form()` and `st.form_submit_button()` with input validation and registration details.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
@@ -59,8 +62,8 @@ streamlit run filename.py
 
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
+- Managing user inputs, forms and file uploads.
 - Performing PDF processing, text extraction and text chunking.
-- Managing application data using Streamlit Session State.
 
 ## 👨‍💻 Author
 
