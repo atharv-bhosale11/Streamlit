@@ -44,3 +44,21 @@ with st.form("student_form"):
         use_container_width=True
     )
 
+if submitted:
+
+        if not name.strip() or not email.strip():
+            st.error("Please enter your name and email address.")
+
+        elif gender == "Select":
+            st.warning("Please select your gender.")
+
+        else:
+            st.success("Registration Successful!")
+
+            st.subheader("Registered Student Details")
+
+            st.write("**Name:**", name)
+            st.write("**Email:**", email)
+            st.write("**Age:**", age)
+            st.write("**Gender:**", gender)
+            st.write("**Course:**", course)
