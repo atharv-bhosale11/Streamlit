@@ -13,7 +13,7 @@ st.write("Enter your details to register.")
 st.divider()
 
 # Create Form
-with st.form("student_form"):
+with st.form("student_form"): 
 
     st.subheader("Personal Information")
 
