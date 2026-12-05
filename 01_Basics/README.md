@@ -64,6 +64,8 @@ streamlit run filename.py
 - Implementing dynamic user interfaces and interactive components.
 - Managing user inputs, forms and file uploads.
 - Performing PDF processing, text extraction and text chunking.
+- Managing application data using Streamlit Session State.
+- Building interactive forms with input validation and submission handling.
 
 ## 👨‍💻 Author
 
