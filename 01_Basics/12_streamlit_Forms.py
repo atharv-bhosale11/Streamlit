@@ -37,3 +37,10 @@ with st.form("student_form"):
         "Select Course",
         ["Python", "Java", "Data Science", "Artificial Intelligence"]
     )
+
+# Submit Button
+    submitted = st.form_submit_button(
+        "Register",
+        use_container_width=True
+    )
+
