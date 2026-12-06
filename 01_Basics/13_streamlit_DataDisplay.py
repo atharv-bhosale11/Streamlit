@@ -45,3 +45,16 @@ st.json(student_json)
 
 st.divider()
 
+st.subheader("4. Student Statistics")
+
+col1, col2, col3 = st.columns(3)
+
+with col1:
+    st.metric("Total Students", len(df))
+
+with col2:
+    st.metric("Average Marks", round(df["Marks"].mean(), 2))
+
+with col3:
+    st.metric("Highest Marks", df["Marks"].max())
+
