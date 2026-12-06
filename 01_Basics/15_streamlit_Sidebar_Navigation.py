@@ -31,3 +31,14 @@ elif menu == "About":
         "This application demonstrates sidebar navigation "
         "using Streamlit."
     )
+
+elif menu == "Courses":
+
+    st.header("🎓 Available Courses")
+
+    course = st.selectbox(
+        "Select Your Course",
+        ["Python", "Java", "Data Science", "Artificial Intelligence"]
+    )
+
+    st.success(f"You selected: {course}")
