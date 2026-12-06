@@ -10,7 +10,7 @@ st.set_page_config(
 st.title("📊 Streamlit Data Display")
 st.write("Explore different ways to display data using Streamlit.")
 
-st.divider()
+st.divider() 
 
 data = {
     "Name": ["Rushi", "Rahul", "Priya", "Sneha", "Amit"],
