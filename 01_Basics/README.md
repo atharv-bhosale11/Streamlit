@@ -43,6 +43,9 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 **13. Data Display – `13_streamlit_DataDisplay.py`**
 - Demonstrates different data display methods using `st.dataframe()`, `st.table()` and `st.json()`, along with student statistics using `st.metric()`.
 
+**14. Charts and Visualizations – `14_streamlitCharts_and_Visualizations.py`**
+- Demonstrates data visualization using `st.bar_chart()`, `st.line_chart()` and `st.area_chart()` with sales, expenses and profit statistics.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
@@ -70,7 +73,7 @@ streamlit run filename.py
 - Managing application data using Streamlit Session State.
 - Building interactive forms with input validation and submission handling.
 - Displaying structured data using DataFrames, tables and JSON.
-  
+
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
