@@ -6,3 +6,8 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
+
+st.title("📊 Streamlit Data Display")
+st.write("Explore different ways to display data using Streamlit.")
+
+st.divider()
