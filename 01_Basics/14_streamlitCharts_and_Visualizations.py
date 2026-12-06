@@ -20,3 +20,18 @@ data = {
 }
 
 df = pd.DataFrame(data)
+
+st.subheader("Sales Dataset")
+st.dataframe(df, use_container_width=True, hide_index=True)
+
+st.divider()
+
+st.subheader("1. Bar Chart")
+
+st.bar_chart(
+    df,
+    x="Month",
+    y="Sales"
+)
+
+st.divider()
