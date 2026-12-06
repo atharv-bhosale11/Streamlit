@@ -5,7 +5,7 @@ st.set_page_config(
     page_icon="📚",
     layout="wide"
 )
-
+ 
 st.title("📚 Streamlit Sidebar Navigation")
 st.write("Explore different sections using the sidebar menu.")
 
@@ -42,3 +42,12 @@ elif menu == "Courses":
     )
 
     st.success(f"You selected: {course}")
+elif menu == "Contact":
+
+    st.header("📞 Contact Us")
+    st.write("Email: example@gmail.com")
+    st.write("Phone: +91 9876543210")
+
+st.sidebar.divider()
+
+st.sidebar.caption("Built using Python and Streamlit")
