@@ -23,3 +23,11 @@ if menu == "Home":
     st.header("🏠 Home")
     st.write("Welcome to the Streamlit Navigation Application!")
     st.info("Use the sidebar to explore different sections.")
+
+elif menu == "About":
+
+    st.header("ℹ️ About Us")
+    st.write(
+        "This application demonstrates sidebar navigation "
+        "using Streamlit."
+    )
