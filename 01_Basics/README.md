@@ -40,16 +40,19 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 **12. Student Registration Form – `12_streamlit_Forms.py`**
 - Creates an interactive student registration form using `st.form()` and `st.form_submit_button()` with input validation and registration details.
 
+**13. Data Display – `13_streamlit_DataDisplay.py`**
+- Demonstrates different data display methods using `st.dataframe()`, `st.table()` and `st.json()`, along with student statistics using `st.metric()`.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
 - **Framework:** Streamlit
-- **Library:** PyPDF2
+- **Libraries:** PyPDF2, Pandas
 
 ## 📦 Installation
 
 ```bash
-pip install streamlit PyPDF2
+pip install streamlit PyPDF2 pandas
 ```
 
 ## ▶️ How to Run
@@ -62,9 +65,9 @@ streamlit run filename.py
 
 - Developing interactive web applications using Streamlit.
 - Implementing dynamic user interfaces and interactive components.
+- Managing user inputs, forms and file uploads.
 - Performing PDF processing, text extraction and text chunking.
 - Managing application data using Streamlit Session State.
-- Building interactive forms with input validation and submission handling.
 
 ## 👨‍💻 Author
 
