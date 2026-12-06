@@ -17,3 +17,9 @@ menu = st.sidebar.radio(
     "Select a Section",
     ["Home", "About", "Courses", "Contact"]
 )
+
+if menu == "Home":
+
+    st.header("🏠 Home")
+    st.write("Welcome to the Streamlit Navigation Application!")
+    st.info("Use the sidebar to explore different sections.")
