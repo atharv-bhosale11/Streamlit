@@ -6,7 +6,7 @@ st.set_page_config(
     layout="wide"
 )
  
-st.title("📚 Streamlit Sidebar Navigation")
+st.title("📚 Streamlit Sidebar Navigation") 
 st.write("Explore different sections using the sidebar menu.")
 
 st.divider()
