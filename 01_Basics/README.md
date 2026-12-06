@@ -73,7 +73,8 @@ streamlit run filename.py
 - Managing application data using Streamlit Session State.
 - Building interactive forms with input validation and submission handling.
 - Displaying structured data using DataFrames, tables and JSON.
-
+- Creating interactive charts and visualizing data trends using Streamlit.
+  
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
