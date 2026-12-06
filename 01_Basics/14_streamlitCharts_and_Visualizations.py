@@ -45,3 +45,6 @@ with col1:
 
 with col2:
     st.metric("Total Expenses", f"₹{df['Expenses'].sum():,}")
+
+with col3:
+    st.metric("Total Profit", f"₹{df['Profit'].sum():,}")
