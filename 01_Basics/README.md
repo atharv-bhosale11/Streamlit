@@ -68,7 +68,9 @@ streamlit run filename.py
 - Managing user inputs, forms and file uploads.
 - Performing PDF processing, text extraction and text chunking.
 - Managing application data using Streamlit Session State.
-
+- Building interactive forms with input validation and submission handling.
+- Displaying structured data using DataFrames, tables and JSON.
+  
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
