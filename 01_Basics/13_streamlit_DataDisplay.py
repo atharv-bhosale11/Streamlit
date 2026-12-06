@@ -30,3 +30,18 @@ st.dataframe(
 )
 
 st.divider()
+
+st.subheader("2. Static Table")
+
+st.table(df)
+
+st.divider()
+
+st.subheader("3. JSON Data")
+
+student_json = df.to_dict(orient="records")
+
+st.json(student_json)
+
+st.divider()
+
