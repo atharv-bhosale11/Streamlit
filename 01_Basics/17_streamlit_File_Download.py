@@ -1,4 +1,4 @@
-mport streamlit as st
+import streamlit as st
 import pandas as pd
 
 st.title("Student Data Download App")
@@ -12,3 +12,9 @@ data = {
     "Marks": [85, 78, 92, 88, 75],
     "City": ["Mumbai", "Pune", "Nashik", "Thane", "Nagpur"]
 }
+
+df = pd.DataFrame(data)
+st.subheader("Student Records")
+st.dataframe(df)
+
+csv_data = df.to_csv(index=False).encode("utf-8")
