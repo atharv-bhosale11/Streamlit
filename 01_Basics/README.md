@@ -56,9 +56,17 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 - Demonstrates different data display methods using `st.dataframe()`, `st.table()` and `st.json()`, along with student statistics using `st.metric()`.
 
+**14. Charts and Visualizations – `14_streamlitCharts_and_Visualizations.py`**
+
+- Creates interactive data visualizations using Streamlit chart components such as `st.bar_chart()`, `st.line_chart()` and `st.area_chart()`.
+
 **15. Sidebar Navigation – `15_streamlit_Sidebar_Navigation.py`**
 
-- Implements a sidebar navigation menu using `st.sidebar.radio()` to switch between Home, About, Courses and Contact sections. Demonstrates dynamic content display and course selection using `st.selectbox()`.
+- Implements sidebar navigation using `st.sidebar.radio()` to switch between Home, About, Courses and Contact sections. Demonstrates dynamic content display and course selection using `st.selectbox()`.
+
+**16. Form Validation and Conditional Logic – `16_streamlit_Validation_and_ConditionalLogic.py`**
+
+- Develops a course registration application with student details, input validation and conditional messages based on programming experience.
 
 ## 🛠️ Technologies Used
 
@@ -85,9 +93,8 @@ streamlit run filename.py
 - Managing user inputs, forms and file uploads.
 - Performing PDF processing, text extraction and text chunking.
 - Managing application data using Streamlit Session State.
-- Building interactive forms with input validation and submission handling.
+- Building interactive forms with input validation and conditional logic.
 - Displaying structured data using DataFrames, tables and JSON.
-- Creating sidebar navigation menus and dynamic application sections.
 
 ## 👨‍💻 Author
 
