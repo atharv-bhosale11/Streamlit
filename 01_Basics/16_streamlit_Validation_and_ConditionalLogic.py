@@ -18,3 +18,15 @@ with st.form("registration_form"):
     name = st.text_input("Enter Your Name")
 
     email = st.text_input("Enter Your Email")
+
+age = st.number_input(
+        "Enter Your Age",
+        min_value=1,
+        max_value=100,
+        value=18
+    )
+
+    course = st.selectbox(
+        "Select Your Course",
+        ["Select Course", "Python", "Java", "Data Science", "AI"]
+    )
