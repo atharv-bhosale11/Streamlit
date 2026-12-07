@@ -1,1 +1,7 @@
+import streamlit as st
 
+st.set_page_config(
+    page_title="Course Registration",
+    page_icon="📝",
+    layout="centered"
+)
