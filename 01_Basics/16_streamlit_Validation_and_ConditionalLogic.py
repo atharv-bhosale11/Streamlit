@@ -6,7 +6,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("📝 Course Registration")
+st.title("📝 Course Registration") 
 st.write("Register for your preferred programming course.")
 
 st.divider()
