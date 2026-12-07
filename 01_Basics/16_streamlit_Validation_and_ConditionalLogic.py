@@ -66,6 +66,8 @@ if submitted:
         if experience == "Beginner":
             st.info("Welcome! Start your programming journey with us.")
 
-
+        elif experience == "Intermediate":
+            st.info("Great! Continue improving your programming skills.")
+            
         else:
             st.info("Excellent! Explore advanced programming concepts.")
