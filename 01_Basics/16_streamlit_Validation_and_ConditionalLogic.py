@@ -26,6 +26,11 @@ age = st.number_input(
         value=18
     )
 
+submitted = st.form_submit_button(
+        "Submit Registration",
+        use_container_width=True
+    )
+
     course = st.selectbox(
         "Select Your Course",
         ["Select Course", "Python", "Java", "Data Science", "AI"]
