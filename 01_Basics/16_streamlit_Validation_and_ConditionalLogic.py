@@ -41,3 +41,13 @@ experience = st.radio(
         ["Beginner", "Intermediate", "Advanced"]
     )
 
+if submitted:
+
+    if not name.strip():
+        st.error("Please enter your name.")
+
+    elif not email.strip() or "@" not in email:
+        st.error("Please enter a valid email address.")
+
+    elif course == "Select Course":
+        st.warning("Please select a course.")
