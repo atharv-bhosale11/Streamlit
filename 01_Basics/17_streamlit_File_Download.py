@@ -15,7 +15,7 @@ data = {
 
 df = pd.DataFrame(data)
 st.subheader("Student Records")
-st.dataframe(df)
+st.dataframe(df) 
 
 csv_data = df.to_csv(index=False).encode("utf-8")
 
