@@ -25,3 +25,5 @@ st.download_button(
     file_name="student_data.csv",
     mime="text/csv"
 )
+
+st.success("Your student data is ready to download!!!!!")
