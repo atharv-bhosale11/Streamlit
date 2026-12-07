@@ -51,3 +51,14 @@ if submitted:
 
     elif course == "Select Course":
         st.warning("Please select a course.")
+
+    else:
+        st.success("Registration Successful!")
+
+        st.subheader("Registration Details")
+
+        st.write("**Name:**", name)
+        st.write("**Email:**", email)
+        st.write("**Age:**", age)
+        st.write("**Course:**", course)
+        st.write("**Experience:**", experience)
