@@ -5,3 +5,8 @@ st.set_page_config(
     page_icon="📝",
     layout="centered"
 )
+
+st.title("📝 Course Registration")
+st.write("Register for your preferred programming course.")
+
+st.divider()
