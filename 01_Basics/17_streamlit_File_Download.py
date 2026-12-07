@@ -1,1 +1,14 @@
+mport streamlit as st
+import pandas as pd
 
+st.title("Student Data Download App")
+
+st.write("View student records and download them as a CSV file.")
+
+# Student Data
+data = {
+    "Name": ["Rohan", "Vikas", "Priya", "Sneha", "Amit"],
+    "Age": [22, 21, 23, 22, 24],
+    "Marks": [85, 78, 92, 88, 75],
+    "City": ["Mumbai", "Pune", "Nashik", "Thane", "Nagpur"]
+}
