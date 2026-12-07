@@ -18,3 +18,10 @@ st.subheader("Student Records")
 st.dataframe(df)
 
 csv_data = df.to_csv(index=False).encode("utf-8")
+
+st.download_button(
+    label="Download Student Data",
+    data=csv_data,
+    file_name="student_data.csv",
+    mime="text/csv"
+)
