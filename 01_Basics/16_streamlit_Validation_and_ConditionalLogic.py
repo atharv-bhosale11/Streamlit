@@ -30,3 +30,9 @@ age = st.number_input(
         "Select Your Course",
         ["Select Course", "Python", "Java", "Data Science", "AI"]
     )
+
+experience = st.radio(
+        "Programming Experience",
+        ["Beginner", "Intermediate", "Advanced"]
+    )
+
