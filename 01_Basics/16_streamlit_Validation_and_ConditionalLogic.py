@@ -62,3 +62,10 @@ if submitted:
         st.write("**Age:**", age)
         st.write("**Course:**", course)
         st.write("**Experience:**", experience)
+
+        if experience == "Beginner":
+            st.info("Welcome! Start your programming journey with us.")
+
+
+        else:
+            st.info("Excellent! Explore advanced programming concepts.")
