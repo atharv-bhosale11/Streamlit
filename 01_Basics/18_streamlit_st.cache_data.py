@@ -23,3 +23,8 @@ def load_student_data():
     df = pd.DataFrame(data)
     
         return df
+
+df = load_student_data()
+
+st.subheader("Student Records")
+st.dataframe(df)
