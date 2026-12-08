@@ -19,3 +19,7 @@ def load_student_data():
         "Java": [90, 82, 95, 80, 79],
         "SQL": [88, 75, 89, 92, 84]
     }
+
+    df = pd.DataFrame(data)
+    
+        return df
