@@ -33,3 +33,8 @@ df["Average"] = df[["Python", "Java", "SQL"]].mean(axis=1)
 
 st.subheader("Student Average Marks")
 st.dataframe(df[["Name", "Average"]])
+
+st.metric(
+    label="Total Students",
+    value=len(df)
+)
