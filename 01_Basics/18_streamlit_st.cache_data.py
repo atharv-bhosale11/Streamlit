@@ -28,3 +28,8 @@ df = load_student_data()
 
 st.subheader("Student Records")
 st.dataframe(df)
+
+df["Average"] = df[["Python", "Java", "SQL"]].mean(axis=1)
+
+st.subheader("Student Average Marks")
+st.dataframe(df[["Name", "Average"]])
