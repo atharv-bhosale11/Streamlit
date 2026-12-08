@@ -26,6 +26,12 @@ for i in range(1, 101):
             elif i == 60:
                 st.write("Cleaning student data...")
 
+    status.update(
+            label="Data processing completed!",
+            state="complete",
+            expanded=False
+        )
+
             elif i == 90:
-                st.write("Generating final results...")
+                st.write("Generating final results wait...")
 
