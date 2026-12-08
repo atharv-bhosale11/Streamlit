@@ -9,3 +9,13 @@ st.title("Student Performance Dashboard")
 def load_student_data():
 
     print("Loading student data...")
+
+# Simulate a time-consuming operation
+    time.sleep(3)
+
+    data = {
+        "Name": ["Yash", "Sanjay", "Priya", "Sneha", "Amit"],
+        "Python": [85, 78, 92, 88, 75],
+        "Java": [90, 82, 95, 80, 79],
+        "SQL": [88, 75, 89, 92, 84]
+    }
