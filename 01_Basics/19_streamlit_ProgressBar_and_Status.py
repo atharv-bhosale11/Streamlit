@@ -18,4 +18,10 @@ for i in range(1, 101):
 
             progress_bar.progress(i)
 
-            status_text.text("Processing... {i}% completed")
+            status_text.text(F"Processing... {i}% completed")
+    
+            if i == 30:
+                st.write("Reading student records...")
+
+            elif i == 60:
+                st.write("Cleaning student data...")
