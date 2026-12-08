@@ -68,6 +68,10 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 - Develops a course registration application with student details, input validation and conditional messages based on programming experience.
 
+**17. File Download – `17_streamlit_File_Download.py`**
+
+- Creates a student data table using Pandas and implements CSV file downloading using `st.download_button()`.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
