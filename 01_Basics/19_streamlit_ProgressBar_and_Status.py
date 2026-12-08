@@ -25,3 +25,7 @@ for i in range(1, 101):
 
             elif i == 60:
                 st.write("Cleaning student data...")
+
+            elif i == 90:
+                st.write("Generating final results...")
+
