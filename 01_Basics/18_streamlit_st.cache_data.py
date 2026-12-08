@@ -38,3 +38,8 @@ st.metric(
     label="Total Students",
     value=len(df)
 )
+
+st.metric(
+    label="Class Average",
+    value=round(df["Average"].mean(), 2)
+)
