@@ -11,3 +11,11 @@ if st.button("Start Processing"):
     status_text = st.empty()
 
     with st.status("Student records Processing....", expanded=True) as status:
+
+for i in range(1, 101):
+
+            time.sleep(0.05)
+
+            progress_bar.progress(i)
+
+            status_text.text("Processing... {i}% completed")
