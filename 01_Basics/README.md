@@ -72,6 +72,11 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 - Creates a student data table using Pandas and implements CSV file downloading using `st.download_button()`.
 
+**18. Streamlit Caching – `18_streamlit_st.cache_data.py`**
+
+- Demonstrates data caching using `@st.cache_data` to avoid repeated execution of time-consuming operations. Displays student records, calculates average marks, shows performance metrics and provides a button to clear cached data using `st.cache_data.clear()`.
+
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
