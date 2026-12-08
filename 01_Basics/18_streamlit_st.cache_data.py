@@ -43,3 +43,7 @@ st.metric(
     label="Class Average",
     value=round(df["Average"].mean(), 2)
 )
+
+if st.button("Clear Cache"):
+    st.cache_data.clear()
+    st.success("Cache cleared Successfully!")
