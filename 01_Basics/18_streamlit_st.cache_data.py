@@ -10,7 +10,7 @@ def load_student_data():
 
     print("Loading student data...")
 
-# Simulate a time-consuming operation
+# Simulate a time-consuming operation 
     time.sleep(3)
 
     data = {
