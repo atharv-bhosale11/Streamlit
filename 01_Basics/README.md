@@ -101,6 +101,7 @@ streamlit run filename.py
 - Displaying structured data using DataFrames, tables and JSON.
 - Creating data visualizations and charts.
 - Implementing sidebar navigation and dynamic application sections.
+- Generating and downloading CSV files using Streamlit.
 
 ## 👨‍💻 Author
 
