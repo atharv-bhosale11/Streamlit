@@ -76,6 +76,9 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 - Demonstrates data caching using `@st.cache_data` to avoid repeated execution of time-consuming operations. Displays student records, calculates average marks, shows performance metrics and provides a button to clear cached data using `st.cache_data.clear()`.
 
+**19. Progress Bar and Status – `19_streamlit_ProgressBar_and_Status.py`**
+
+- Demonstrates progress tracking using `st.progress()`, execution status updates using `st.status()` and dynamic messages during long-running operations.
 
 ## 🛠️ Technologies Used
 
@@ -107,8 +110,7 @@ streamlit run filename.py
 - Creating data visualizations and charts.
 - Implementing sidebar navigation and dynamic application sections.
 - Generating and downloading CSV files using Streamlit.
-- Implementing data caching using `@st.cache_data` to improve application performance.
-  
+
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
