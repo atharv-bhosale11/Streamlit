@@ -110,6 +110,8 @@ streamlit run filename.py
 - Creating data visualizations and charts.
 - Implementing sidebar navigation and dynamic application sections.
 - Generating and downloading CSV files using Streamlit.
+- Implementing data caching using `@st.cache_data` to improve application performance.
+- Tracking application progress and displaying execution status using Streamlit components.
 
 ## 👨‍💻 Author
 
