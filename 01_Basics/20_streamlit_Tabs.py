@@ -13,3 +13,8 @@ with tab2:
     st.header("About Page")
     st.write("This application is created by using Python and Streamlit.")
     st.info("Learning Streamlit step by step.")
+
+with tab3:
+    st.header("Contact Page")
+    st.write("You can contact us through email.")
+    st.text("Email: example@gmail.com")
