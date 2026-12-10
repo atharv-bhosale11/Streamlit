@@ -55,3 +55,9 @@ with tab6:
     name = st.text_input("Enter your name")
     email = st.text_input("Enter your email")
     message = st.text_area("Enter your message")
+
+  if st.button("Submit"):
+        if name and email and message:
+            st.success("Your details have been submitted!")
+        else:
+            st.warning("Please fill in all fields.")
