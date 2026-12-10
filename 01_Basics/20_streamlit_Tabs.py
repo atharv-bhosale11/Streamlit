@@ -29,3 +29,10 @@ with tab3:
     st.write("3. Machine Learning")
     st.write("4. Deep Learning")
     st.write("5. Generative AI")
+
+with tab4:
+    st.header("My Projects")
+    st.write("1. Student Management System")
+    st.write("2. Expense Tracker")
+    st.write("3. Quiz Application")
+    st.write("4. PDF Reader")
