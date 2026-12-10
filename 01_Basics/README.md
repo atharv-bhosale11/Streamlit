@@ -117,7 +117,14 @@ streamlit run filename.py
 - Generating and downloading CSV files using Streamlit.
 - Implementing data caching using `@st.cache_data` to improve application performance.
 - Tracking application progress and displaying execution status using Streamlit components.
+- Creating multiple tabs using `st.tabs()`.
+- Organizing application content into separate sections.
+- Uploading and displaying images using `st.file_uploader()` and `st.image()`.
+- Collecting user information using `st.text_input()` and `st.text_area()`.
+- Handling button clicks and form validation.
+- Displaying success and warning messages based on user input.
 
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
+s
