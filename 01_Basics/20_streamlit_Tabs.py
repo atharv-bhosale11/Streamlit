@@ -4,3 +4,7 @@ st.title("Streamlit Tabs")
 
 tab1, tab2, tab3 = st.tabs(["Home", "About", "Contact"])
 
+with tab1:
+    st.header("Home Page")
+    st.write("Welcome to Atharv's Streamlit application!")
+    st.success("You are viewing the Home tab.")
