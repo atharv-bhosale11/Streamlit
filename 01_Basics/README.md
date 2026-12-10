@@ -80,6 +80,11 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 
 - Demonstrates progress tracking using `st.progress()`, execution status updates using `st.status()` and dynamic messages during long-running operations.
 
+**20. Streamlit Tabs (`20_streamlit_Tabs.py`)**
+- Demonstrates how to create multiple tabs using `st.tabs()`.
+- Organizes application content into six sections: Home, About, Courses, Projects, Gallery, and Contact.
+- Covers image uploading, text inputs, text areas, buttons, and form validation.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
