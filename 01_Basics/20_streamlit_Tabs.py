@@ -45,3 +45,13 @@ with tab5:
         "Upload an image",
         type=["jpg", "jpeg", "png"]
     )
+
+f uploaded_file is not None:
+        st.image(uploaded_file, caption="Uploaded Image")
+
+with tab6:
+    st.header("Contact Us")
+
+    name = st.text_input("Enter your name")
+    email = st.text_input("Enter your email")
+    message = st.text_area("Enter your message")
