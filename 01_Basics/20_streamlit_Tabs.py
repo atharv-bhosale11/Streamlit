@@ -40,3 +40,8 @@ with tab4:
 with tab5:
     st.header("Gallery")
     st.write("Here you can display images.")
+
+ uploaded_file = st.file_uploader(
+        "Upload an image",
+        type=["jpg", "jpeg", "png"]
+    )
