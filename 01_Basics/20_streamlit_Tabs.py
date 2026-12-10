@@ -36,3 +36,7 @@ with tab4:
     st.write("2. Expense Tracker")
     st.write("3. Quiz Application")
     st.write("4. PDF Reader")
+
+with tab5:
+    st.header("Gallery")
+    st.write("Here you can display images.")
