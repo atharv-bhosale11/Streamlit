@@ -8,3 +8,8 @@ with tab1:
     st.header("Home Page")
     st.write("Welcome to Atharv's Streamlit application!")
     st.success("You are viewing the Home tab.")
+
+with tab2:
+    st.header("About Page")
+    st.write("This application is created by using Python and Streamlit.")
+    st.info("Learning Streamlit step by step.")
