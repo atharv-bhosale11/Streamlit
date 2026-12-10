@@ -2,7 +2,15 @@ import streamlit as st
 
 st.title("Streamlit Tabs")
 
-tab1, tab2, tab3 = st.tabs(["Home", "About", "Contact"])
+
+tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
+    "Home",
+    "About",
+    "Courses",
+    "Projects",
+    "Gallery",
+    "Contact"
+])
 
 with tab1:
     st.header("Home Page")
