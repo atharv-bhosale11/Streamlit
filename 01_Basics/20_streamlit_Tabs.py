@@ -23,6 +23,9 @@ with tab2:
     st.info("Learning Streamlit step by step.")
 
 with tab3:
-    st.header("Contact Page")
-    st.write("You can contact us through email.")
-    st.text("Email: example@gmail.com")
+    st.header("Available Courses")
+    st.write("1. Python Programming")
+    st.write("2. Data Science")
+    st.write("3. Machine Learning")
+    st.write("4. Deep Learning")
+    st.write("5. Generative AI")
