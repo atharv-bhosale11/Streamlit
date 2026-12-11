@@ -10,3 +10,8 @@ with col1:
     st.subheader("Python")
     st.write("Learn Python Programming.")
     st.success("Beginner Level")
+
+with col2:
+    st.subheader("Machine Learning")
+    st.write("Learn Machine Learning Concepts and Algorithms")
+    st.info("Intermediate Level")
