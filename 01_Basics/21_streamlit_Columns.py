@@ -15,3 +15,8 @@ with col2:
     st.subheader("Machine Learning")
     st.write("Learn Machine Learning Concepts and Algorithms")
     st.info("Intermediate Level")
+
+with col3:
+    st.subheader("Deep Learning")
+    st.write("Learn Neural Networks like ANN ,CNN, FNN & RNN")
+    st.warning("Advanced")
