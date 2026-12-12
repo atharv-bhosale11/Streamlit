@@ -62,3 +62,7 @@ if st.button("Submit"):
         with col1:
             st.write("Name:", name)
             st.write("Age:", age)
+
+        with col2:
+            st.write("Course:", course)
+            st.write("City:", city)
