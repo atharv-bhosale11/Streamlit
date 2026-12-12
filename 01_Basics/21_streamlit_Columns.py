@@ -42,5 +42,13 @@ st.header("3. Student Information")
 col1, col2 = st.columns(2)
 
 with col1:
-    name = st.text_input("Enter  Name :")
-    age = st.number_input("Enter Age  :", min_value=1, max_value=100)
+    name = st.text_input("Enter Your Name  : ")
+    age = st.number_input("Enter Your Age  : ", min_value=1, max_value=100)
+
+with col2:
+    course = st.selectbox(
+        "Select your course",
+        ["Python", "Deep Learning", "Machine Learning"]
+    )
+
+    city = st.text_input("Enter Your City :")
