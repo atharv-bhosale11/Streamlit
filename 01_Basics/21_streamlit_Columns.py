@@ -66,3 +66,5 @@ if st.button("Submit"):
         with col2:
             st.write("Course:", course)
             st.write("City:", city)
+     else:
+        st.warning("Please enter your name and city.")
