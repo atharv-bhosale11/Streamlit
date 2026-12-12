@@ -131,6 +131,8 @@ streamlit run filename.py
 - Collecting user information using `st.text_input()` and `st.text_area()`.
 - Handling button clicks and form validation.
 - Displaying success and warning messages based on user input.
+- Creating and organizing side-by-side layouts using st.columns() with equal and custom width ratios.
+- Displaying content, collecting user inputs, and handling form validation within columns.
 
 ## 👨‍💻 Author
 
