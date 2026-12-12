@@ -34,3 +34,7 @@ with left:
 with right:
     st.subheader("Sidebar Section")
     st.write("Small section.")
+
+st.divider()
+
+st.header("3. Student Information")
