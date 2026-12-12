@@ -58,3 +58,7 @@ if st.button("Submit"):
         st.success("Student Information Submitted Successfully!")
 
         col1, col2 = st.columns(2)
+
+        with col1:
+            st.write("Name:", name)
+            st.write("Age:", age)
