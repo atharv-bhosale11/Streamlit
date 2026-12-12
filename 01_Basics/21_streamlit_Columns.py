@@ -20,3 +20,7 @@ with col3:
     st.subheader("Deep Learning")
     st.write("Learn Neural Networks like ANN ,CNN, FNN & RNN")
     st.warning("Advanced")
+
+st.divider()
+
+st.header("2. Different Column Widths")
