@@ -30,3 +30,7 @@ left, right = st.columns([2, 1])
 with left:
     st.subheader("Main Section")
     st.write("This column occupies twice the width of the right column.")
+
+with right:
+    st.subheader("Sidebar Section")
+    st.write("Small section.")
