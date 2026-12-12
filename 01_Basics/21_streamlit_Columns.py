@@ -26,3 +26,7 @@ st.divider()
 st.header("2. Different Column Widths")
 
 left, right = st.columns([2, 1])
+
+with left:
+    st.subheader("Main Section")
+    st.write("This column occupies twice the width of the right column.")
