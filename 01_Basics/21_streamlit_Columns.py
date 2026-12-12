@@ -38,3 +38,9 @@ with right:
 st.divider()
 
 st.header("3. Student Information")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    name = st.text_input("Enter  Name :")
+    age = st.number_input("Enter Age  :", min_value=1, max_value=100)
