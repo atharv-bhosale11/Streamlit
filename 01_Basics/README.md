@@ -85,6 +85,14 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 - Organizes application content into six sections: Home, About, Courses, Projects, Gallery, and Contact.
 - Covers image uploading, text inputs, text areas, buttons, and form validation.
 
+**21. Streamlit Columns (`21_streamlit_Columns.py`)**
+- Demonstrates how to arrange content side by side using `st.columns()`.
+- Creates multiple equal-width columns to organize application layouts.
+- Explores different column width ratios using `st.columns([2, 1])`.
+- Uses columns to display course information and student details.
+- Covers user input, number input, selectbox, buttons, and form validation.
+- Displays submitted information in a structured column layout.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
@@ -127,4 +135,4 @@ streamlit run filename.py
 ## 👨‍💻 Author
 
 **Atharv Tushar Bhosale**
-s
+
