@@ -52,3 +52,7 @@ with col2:
     )
 
     city = st.text_input("Enter Your City :")
+
+if st.button("Submit"):
+    if name and city:
+        st.success("Student Information Submitted Successfully!")
