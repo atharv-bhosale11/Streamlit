@@ -24,3 +24,5 @@ with col3:
 st.divider()
 
 st.header("2. Different Column Widths")
+
+left, right = st.columns([2, 1])
