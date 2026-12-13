@@ -32,3 +32,5 @@ with st.container():
             st.write("Course:", course)
         else:
             st.warning("Please enter your name.")
+
+st.divider()
