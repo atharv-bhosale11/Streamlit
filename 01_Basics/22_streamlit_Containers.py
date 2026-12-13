@@ -34,3 +34,9 @@ with st.container():
             st.warning("Please enter your name.")
 
 st.divider()
+
+st.header("3. Container with Border")
+
+with st.container(border=True):
+    st.subheader("Course Details")
+    st.write("Python Programming")
