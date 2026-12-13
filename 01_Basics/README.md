@@ -139,6 +139,8 @@ streamlit run filename.py
 - Displaying success and warning messages based on user input.
 - Creating and organizing side-by-side layouts using st.columns() with equal and custom width ratios.
 - Displaying content, collecting user inputs, and handling form validation within columns.
+- Creating and organizing content using `st.container()` with context managers, variables, and borders.
+- Managing and displaying grouped content, including user inputs and registration details, inside containers.
 
 ## 👨‍💻 Author
 
