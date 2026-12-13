@@ -11,3 +11,4 @@ with st.container():
     st.write("Location: India")
 
     st.success("Student details displayed successfully!")
+st.divider()
