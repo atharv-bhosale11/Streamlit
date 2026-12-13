@@ -93,6 +93,12 @@ This section covers Streamlit fundamentals and demonstrates how to build interac
 - Covers user input, number input, selectbox, buttons, and form validation.
 - Displays submitted information in a structured column layout.
 
+**22. Streamlit Containers (`22_streamlit_Containers.py`)**
+- Demonstrates how to group and organize Streamlit elements using `st.container()`.
+- Explores containers with borders using `st.container(border=True)`.
+- Covers adding content using both context managers and container variables.
+- Demonstrates student registration and displaying information inside containers.
+  
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
