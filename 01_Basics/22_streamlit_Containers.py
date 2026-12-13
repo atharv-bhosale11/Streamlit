@@ -43,3 +43,7 @@ with st.container(border=True):
     st.write("Machine Learning")
     st.write("Deep Learning")
     st.info("Explore different technology courses.")
+
+st.divider()
+
+st.header("4. Container Using Variable")
