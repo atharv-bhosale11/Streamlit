@@ -12,3 +12,9 @@ with st.container():
 
     st.success("Student details displayed successfully!")
 st.divider()
+
+st.header("2. Student Registration")
+
+with st.container():
+    name = st.text_input("Enter your name")
+    age = st.number_input("Enter your age", min_value=1, max_value=100)
