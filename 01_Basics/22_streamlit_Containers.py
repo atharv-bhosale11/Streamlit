@@ -40,3 +40,6 @@ st.header("3. Container with Border")
 with st.container(border=True):
     st.subheader("Course Details")
     st.write("Python Programming")
+    st.write("Machine Learning")
+    st.write("Deep Learning")
+    st.info("Explore different technology courses.")
