@@ -47,3 +47,4 @@ with st.container(border=True):
 st.divider()
 
 st.header("4. Container Using Variable")
+container.write("You can add multiple elements to this container.")
