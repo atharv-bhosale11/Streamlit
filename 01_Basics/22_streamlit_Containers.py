@@ -18,3 +18,7 @@ st.header("2. Student Registration")
 with st.container():
     name = st.text_input("Enter your name")
     age = st.number_input("Enter your age", min_value=1, max_value=100)
+    course = st.selectbox(
+        "Select your course",
+        ["Python", "Data Science", "Machine Learning"]
+    )
