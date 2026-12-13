@@ -26,3 +26,9 @@ with st.container():
     if st.button("Register"):
         if name:
             st.success("Registration Successful!")
+
+            st.write("Name:", name)
+            st.write("Age:", age)
+            st.write("Course:", course)
+        else:
+            st.warning("Please enter your name.")
