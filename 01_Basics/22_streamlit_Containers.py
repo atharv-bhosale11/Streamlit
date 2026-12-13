@@ -22,3 +22,7 @@ with st.container():
         "Select your course",
         ["Python", "Data Science", "Machine Learning"]
     )
+
+    if st.button("Register"):
+        if name:
+            st.success("Registration Successful!")
